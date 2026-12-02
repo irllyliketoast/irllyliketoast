@@ -10,7 +10,7 @@ _Hybrid by Design-_ MA in Spanish + BS in Computer Science + BA in Digital Art a
 ## Currently in Progress  
 
 - **Coding Advent**  
-  `Day 1`
+  `Day 2`
 
  ---
 
